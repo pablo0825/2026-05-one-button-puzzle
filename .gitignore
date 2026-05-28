@@ -1,0 +1,31 @@
+# Unity generated folders
+Library/
+Temp/
+Logs/
+UserSettings/
+Obj/
+obj/
+
+# Unity generated project files
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# IDE and OS files
+.vs/
+.idea/
+.superpowers/
+*.tmp
+*.log
+*.DS_Store
+Thumbs.db
+
+# Build output
+Build/
+Builds/
+dist/
+bin/
