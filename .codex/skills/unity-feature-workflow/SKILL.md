@@ -77,6 +77,8 @@ Use this structure unless the project already has a stronger convention:
 ```markdown
 # Feature Name Spec
 
+## Status
+
 ## Purpose
 
 ## User Story
@@ -89,11 +91,19 @@ Use this structure unless the project already has a stronger convention:
 
 ## Acceptance Criteria
 
-## Implementation Notes
-
-## Test Cases
-
 ## Notes
+```
+
+Keep the spec focused on what the feature should do and how the user will judge whether it is correct. `Acceptance Criteria` may describe manual user verification when automated Unity or MCP verification is not planned.
+
+Do not include `Implementation Notes` or `Test Cases` in the default spec. Put implementation details, test planning, and manual Unity verification steps in the implementation plan instead. Add those spec sections only when the user explicitly wants them or when the project has an existing convention that requires them.
+
+For draft or unfinished features, optional spec sections may be added when useful:
+
+```markdown
+## Pending Decisions
+
+## Implementation Status
 ```
 
 Design with single responsibility in mind:
@@ -126,32 +136,42 @@ Use this structure unless the project already has a stronger convention:
 ```markdown
 # Feature Name Implementation Plan
 
+## Status
+
 ## Goal
 
-## Architecture
+## Scope
 
 ## Files
 
-## Tasks
+## Implementation Steps
 
-### Task 1: ...
-
-### Task 2: ...
-
-## Verification
-
-## Manual Play Mode Checks
+## Manual Verification
 
 ## Documentation Updates
+
+## Risks / Open Issues
+```
+
+For code-heavy or higher-risk features, add optional sections only when useful:
+
+```markdown
+## Architecture
+
+## Automatic Verification
+
+## Tests
 ```
 
 The plan must include:
 
 - Exact files to create or modify.
-- Tests to add or update.
-- Verification commands.
-- Manual Unity Play Mode checks for visual, scene, input, physics, or gameplay behavior.
+- Implementation steps.
+- Manual Unity verification checks for visual, scene, input, physics, or gameplay behavior.
+- Automatic verification commands when relevant, such as C# compile checks, Unity Edit Mode tests, or Unity Play Mode tests.
+- Tests to add or update when code behavior is high-risk or practical to test automatically.
 - Documentation updates.
+- Risks, open issues, or pending decisions.
 
 Show the user a Chinese summary of the plan and ask for approval before implementation.
 
